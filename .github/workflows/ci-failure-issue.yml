@@ -4,7 +4,7 @@ name: CI failure issue
 # 中身は共通部品 satou-aaaaa/shared-workflows にある。ここには見張るワークフローの名前（name:）だけを書く。
 on:
   workflow_run:
-    workflows: ["test", "Setup check"]
+    workflows: ["test", "Setup check", "Secret scan", "Labels"]
     types: [completed]
   schedule:
     - cron: "41 */6 * * *"
