@@ -1,0 +1,65 @@
+Name: catanatron
+Version: 3.3.0
+[isle-bridge] games=1 decides=40 avg_ms=0.0 max_ms=0.0 wins={"BLUE": 1}
+[isle-bridge] games=2 decides=76 avg_ms=0.0 max_ms=0.0 wins={"BLUE": 1, "RED": 1}
+Playing 2 games...                                           ━━━━━━ 100% 0:00:00
+AlphaBetaPlayer:RED(depth=2,value_fn=base,prunning=False)    ━━━     50%        
+AlphaBetaPlayer:BLUE(depth=2,value_fn=base,prunning=False)   ━━━     50%        
+AlphaBetaPlayer:ORANGE(depth=2,value_fn=base,prunning=False)          0%        
+ISLE:WHITE(timeout_ms=5000)                                           0%        
+                                  Last 2 Games                                  
+    ╷               ╷       ╷        ╷         ╷           ╷          ╷         
+  # │ SEATING       │ TURNS │ RED VP │ BLUE VP │ ORANGE VP │ WHITE VP │ WINNER  
+╶───┼───────────────┼───────┼────────┼─────────┼───────────┼──────────┼────────╴
+  1 │ RED,WHITE,BL… │   112 │      9 │      10 │         4 │        5 │ BLUE    
+  2 │ BLUE,ORANGE,… │    84 │     10 │       4 │         5 │        4 │ RED     
+    ╵               ╵       ╵        ╵         ╵           ╵          ╵         
+                                 Player Summary                                 
+                                                               ╷ ╷ ╷ ╷  ╷ ╷  ╷  
+                                                               │ │ │ │  │ │  │  
+╶──────────────────────────────────────────────────────────────┼─┼─┼─┼──┼─┼──┼─╴
+  AlphaBetaPlayer:RED(depth=2,value_fn=base,prunning=False)    │ │ │ │  │ │  │  
+  AlphaBetaPlayer:BLUE(depth=2,value_fn=base,prunning=False)   │ │ │ │  │ │  │  
+  AlphaBetaPlayer:ORANGE(depth=2,value_fn=base,prunning=False) │ │ │ │  │ │  │  
+  ISLE:WHITE(timeout_ms=5000)                                  │ │ │ │  │ │  │  
+                                                               ╵ ╵ ╵ ╵  ╵ ╵  ╵  
+              Game Summary              
+            ╷           ╷               
+  AVG TICKS │ AVG TURNS │ AVG DURATION  
+╶───────────┼───────────┼──────────────╴
+     344.00 │     98.00 │  16.685 secs  
+            ╵           ╵               
+json files saved at: /home/runner/work/_temp/out/r015-20261202/games_last
+[isle-bridge] games=1 decides=41 avg_ms=0.0 max_ms=0.0 wins={"WHITE": 1}
+[isle-bridge] games=2 decides=59 avg_ms=0.0 max_ms=0.0 wins={"WHITE": 1, "BLUE": 1}
+Playing 2 games...                                           ━━━━━━ 100% 0:00:00
+ISLE:RED(timeout_ms=5000)                                             0%        
+AlphaBetaPlayer:BLUE(depth=2,value_fn=base,prunning=False)   ━━━     50%        
+AlphaBetaPlayer:ORANGE(depth=2,value_fn=base,prunning=False)          0%        
+AlphaBetaPlayer:WHITE(depth=2,value_fn=base,prunning=False)  ━━━     50%        
+                                  Last 2 Games                                  
+    ╷               ╷       ╷        ╷         ╷           ╷          ╷         
+  # │ SEATING       │ TURNS │ RED VP │ BLUE VP │ ORANGE VP │ WHITE VP │ WINNER  
+╶───┼───────────────┼───────┼────────┼─────────┼───────────┼──────────┼────────╴
+  1 │ WHITE,BLUE,R… │   102 │      3 │       8 │         5 │       11 │ WHITE   
+  2 │ ORANGE,RED,W… │    61 │      3 │      10 │         4 │        5 │ BLUE    
+    ╵               ╵       ╵        ╵         ╵           ╵          ╵         
+                                 Player Summary                                 
+                                                               ╷ ╷ ╷ ╷  ╷ ╷  ╷  
+                                                               │ │ │ │  │ │  │  
+╶──────────────────────────────────────────────────────────────┼─┼─┼─┼──┼─┼──┼─╴
+  ISLE:RED(timeout_ms=5000)                                    │ │ │ │  │ │  │  
+  AlphaBetaPlayer:BLUE(depth=2,value_fn=base,prunning=False)   │ │ │ │  │ │  │  
+  AlphaBetaPlayer:ORANGE(depth=2,value_fn=base,prunning=False) │ │ │ │  │ │  │  
+  AlphaBetaPlayer:WHITE(depth=2,value_fn=base,prunning=False)  │ │ │ │  │ │  │  
+                                                               ╵ ╵ ╵ ╵  ╵ ╵  ╵  
+              Game Summary              
+            ╷           ╷               
+  AVG TICKS │ AVG TURNS │ AVG DURATION  
+╶───────────┼───────────┼──────────────╴
+     294.50 │     81.50 │  14.930 secs  
+            ╵           ╵               
+json files saved at: /home/runner/work/_temp/out/r015-20261202/games_first
+forfeits: 0
+messages: {'hello': 2, 'before': 4, 'step': 1277, 'decide': 135, 'after': 4}
+action kinds: {'BUILD_CITY': 7, 'BUILD_ROAD': 268, 'BUILD_SETTLEMENT': 333, 'BUY_DEVELOPMENT_CARD': 9, 'DISCARD_RESOURCE': 76, 'END_TURN': 65, 'MARITIME_TRADE': 108, 'MOVE_ROBBER': 357, 'PLAY_KNIGHT_CARD': 1, 'PLAY_ROAD_BUILDING': 3, 'ROLL': 4, 'step:BUILD_CITY': 30, 'step:BUILD_ROAD': 178, 'step:BUILD_SETTLEMENT': 61, 'step:BUY_DEVELOPMENT_CARD': 9, 'step:DISCARD_RESOURCE': 141, 'step:END_TURN': 335, 'step:MARITIME_TRADE': 115, 'step:MOVE_ROBBER': 63, 'step:PLAY_KNIGHT_CARD': 1, 'step:PLAY_ROAD_BUILDING': 4, 'step:PLAY_YEAR_OF_PLENTY': 1, 'step:ROLL': 339}

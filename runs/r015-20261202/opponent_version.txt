@@ -1,0 +1,3 @@
+Name: catanatron
+Version: 3.3.0
+commit: ecf9311

@@ -1,0 +1,30 @@
+[isle-bridge] games=1 decides=40 avg_ms=0.0 max_ms=0.0 wins={"BLUE": 1}
+[isle-bridge] games=2 decides=76 avg_ms=0.0 max_ms=0.0 wins={"BLUE": 1, "RED": 1}
+Playing 2 games...                                           ━━━━━━ 100% 0:00:00
+AlphaBetaPlayer:RED(depth=2,value_fn=base,prunning=False)    ━━━     50%        
+AlphaBetaPlayer:BLUE(depth=2,value_fn=base,prunning=False)   ━━━     50%        
+AlphaBetaPlayer:ORANGE(depth=2,value_fn=base,prunning=False)          0%        
+ISLE:WHITE(timeout_ms=5000)                                           0%        
+                                  Last 2 Games                                  
+    ╷               ╷       ╷        ╷         ╷           ╷          ╷         
+  # │ SEATING       │ TURNS │ RED VP │ BLUE VP │ ORANGE VP │ WHITE VP │ WINNER  
+╶───┼───────────────┼───────┼────────┼─────────┼───────────┼──────────┼────────╴
+  1 │ RED,WHITE,BL… │   112 │      9 │      10 │         4 │        5 │ BLUE    
+  2 │ BLUE,ORANGE,… │    84 │     10 │       4 │         5 │        4 │ RED     
+    ╵               ╵       ╵        ╵         ╵           ╵          ╵         
+                                 Player Summary                                 
+                                                               ╷ ╷ ╷ ╷  ╷ ╷  ╷  
+                                                               │ │ │ │  │ │  │  
+╶──────────────────────────────────────────────────────────────┼─┼─┼─┼──┼─┼──┼─╴
+  AlphaBetaPlayer:RED(depth=2,value_fn=base,prunning=False)    │ │ │ │  │ │  │  
+  AlphaBetaPlayer:BLUE(depth=2,value_fn=base,prunning=False)   │ │ │ │  │ │  │  
+  AlphaBetaPlayer:ORANGE(depth=2,value_fn=base,prunning=False) │ │ │ │  │ │  │  
+  ISLE:WHITE(timeout_ms=5000)                                  │ │ │ │  │ │  │  
+                                                               ╵ ╵ ╵ ╵  ╵ ╵  ╵  
+              Game Summary              
+            ╷           ╷               
+  AVG TICKS │ AVG TURNS │ AVG DURATION  
+╶───────────┼───────────┼──────────────╴
+     344.00 │     98.00 │  16.685 secs  
+            ╵           ╵               
+json files saved at: /home/runner/work/_temp/out/r015-20261202/games_last

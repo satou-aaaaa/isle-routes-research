@@ -1,0 +1,5 @@
+finished: 2026-12-02T05:30Z
+exit_code: 0
+commit: a68548ed30906dc86b19f1d571d0580b658de115
+run: https://github.com/satou-aaaaa/isle-routes-research/actions/runs/46817411637
+command: bash scripts/bridge_record.sh 2
