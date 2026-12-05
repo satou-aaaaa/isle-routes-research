@@ -2,6 +2,35 @@
 
 新しい順。勝率は4人戦で、基準は 25%。席は入れ替えて同じ盤を全員が全部の席で打つ（`scripts/run_match.py`・`scripts/gate.py`）。
 
+## 2026-12-05 R-015 橋渡しの骨組みで比較相手と打ち、届く JSON を記録する
+
+| 実行（research-run.yml `r015-20261202`、比較相手は版 3.3.0・コミット ecf9311） | 結果 |
+|---|---|
+| 対局 | AlphaBeta（深さ2）3人＋橋渡し1人、こちらが最後の席で2局・最初の席で2局、計4局とも終局 |
+| 置き換え（時間切れ・反則・落ちた手を相手が乱数に替えた回数） | **0** |
+| 届いた知らせ（1行1つの JSON） | hello 2・before 4・decide 135・step 1277・after 4 |
+| 決めた手（decide）の時間 | 平均 0.0ms・最大 0.0ms（簡単な決まりで選ぶ骨組み） |
+| 勝ち（参考、骨組みは強さを狙っていない） | 4局とも AlphaBeta（橋渡しは各局 3〜5点） |
+
+- 結論: **完了**。骨組み `src/isle/bridge.py`（PR #17）は比較相手の exec ボットの決まりに最後まで答えられ、
+  反則・時間切れは0。R-010（こちらの AI に手を選ばせる）のテストに使う例がそろった。
+- 手の種類（decide で出た候補／step で実際に打たれた手）: BUILD_SETTLEMENT・BUILD_ROAD・BUILD_CITY・
+  BUY_DEVELOPMENT_CARD・MARITIME_TRADE・MOVE_ROBBER・DISCARD_RESOURCE・ROLL・END_TURN・PLAY_KNIGHT_CARD・
+  PLAY_ROAD_BUILDING（step だけ PLAY_YEAR_OF_PLENTY も）。4局では人どうしの交換（OFFER_TRADE など）と独占の手は出なかった。
+- 知らせの形（R-010 で写す表を作るときの要点）:
+  - before・decide の `state` は同じ形（schema_version 2）。盤は before だけが `map.tiles`（立方体座標 `coordinate`・
+    資源・数字）を持ち、decide には無い。建物は頂点の番号、道は頂点の番号2つ（`[[4, 15], "RED"]`）。
+  - `player_state` の `P<i>_` の i は `colors` の並びの位置（相対ではない）。自分の席だけ資源・発展カードの内訳
+    （`P1_WOOD_IN_HAND` など）があり、ほかの席は枚数（`P0_NUM_RESOURCES_IN_HAND`）だけ。手札の推定が要る（R-010）。
+  - `development_listdeck` は残りの山の内訳（最後の局面で騎士13・ROAD_BUILDING 2→1 など）で、引いた札の合計が分かる。
+    ほかの人の BUY_DEVELOPMENT_CARD の step は引いた札が `null` で届くので、誰が何を持つかは推すしかない。
+    `resource_freqdeck` は銀行に残る資源の数。
+  - 手番の段階は `current_prompt`（BUILD_INITIAL_SETTLEMENT など）と `is_discarding`・`is_moving_knight`・
+    `is_road_building` で分かる。これまでの手は `action_records`、ほかの人の手は step で1手ずつ届く。
+  - 答えは `{"action": ["WHITE", "BUILD_SETTLEMENT", 0]}` のように、decide の `playable_actions` の1つをそのまま返す。
+- 実行: research-results の `runs/r015-20261202/`（status.txt・summary.txt・messages.jsonl.gz・games_first/・games_last/・play_*.txt）。
+- 再現: research-run.yml で `bash scripts/bridge_record.sh 2`（外のコードはコンテナでは動かさない）
+
 ## 2026-11-29 R-008 MCTS の読みの数と深さを合わせる
 
 | 設定（MCTS 1人 対 R-003 の MCTS 3人〈読み48回・1巡〉、席を入れ替え、各400局） | 勝率（95%の幅） | 平均点 | 1局の時間 |
