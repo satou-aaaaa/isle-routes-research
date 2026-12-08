@@ -13,9 +13,9 @@
 比較相手のモジュールは import しない
 （NOTICE.md「GPL のコードは取り込まず、比較相手として別に動かすだけ」）。
 
-いまの段階（R-015）は「骨組み＋記録」: 届いた JSON をそのまま記録し（ISLE_BRIDGE_LOG）、
-手は簡単な決まりで選ぶ。盤・局面・手をこちらのエンジンに写してこちらの AI に打たせるのは、
-記録した例を元に R-010 で作る。
+届いた JSON は ISLE_BRIDGE_LOG に記録できる（R-015）。手は R-010 から、盤・局面・手を
+こちらのエンジンに写して（src/isle/bridge_map.py）こちらの AI（ISLE_BRIDGE_AI、既定 greedy_win）に
+選ばせる。写せないとき・落ちたときは簡単な決まりの手に替え、その回数を数える（fallbacks・errors）。
 
 使い方（比較相手を入れた環境で。Actions の research-run.yml からだけ動かす）:
     bash scripts/bridge_record.sh 2
@@ -33,9 +33,9 @@ from typing import IO, Any
 
 PROTOCOL_VERSION = 1
 NAME = "isle-bridge"
-BRIDGE_VERSION = "0.1"  # 記録の形を変えたら上げる
+BRIDGE_VERSION = "0.2"  # 記録の形を変えたら上げる
 
-# 簡単な決まりで選ぶときの好み（先にあるほど選ぶ）。R-010 でこちらの AI に置き換える。
+# 簡単な決まりで選ぶときの好み（先にあるほど選ぶ）。こちらの AI が使えないときだけ使う。
 PREFERRED = ("BUILD_CITY", "BUILD_SETTLEMENT")
 
 
@@ -95,13 +95,44 @@ class Stats:
         self.total_ms = 0.0
         self.wins: dict[str, int] = {}
         self.my_color: str | None = None
+        self.board: Any = None  # bridge_map.BoardMap（before で作る）
+        self.agent: Any = None
+        self.fallbacks = 0  # こちらの AI の手を写せず、代わりの手にした回数
+        self.errors = 0  # 写しで例外が出て、簡単な決まりの手にした回数
 
     def line(self) -> str:
         avg = self.total_ms / self.decides if self.decides else 0.0
         return (
             f"[{NAME}] games={self.games} decides={self.decides} "
-            f"avg_ms={avg:.1f} max_ms={self.max_ms:.1f} wins={json.dumps(self.wins)}"
+            f"avg_ms={avg:.1f} max_ms={self.max_ms:.1f} "
+            f"fallbacks={self.fallbacks} errors={self.errors} wins={json.dumps(self.wins)}"
         )
+
+
+def ai_action(
+    msg: dict[str, Any], actions: list[list[Any]], rng: random.Random, stats: Stats
+) -> list[Any]:
+    """こちらの AI に選ばせた手（写せないときは簡単な決まりの手）。"""
+    state = msg.get("state") or {}
+    if stats.board is not None and actions and state:
+        try:
+            from .agents import make_agent
+            from .bridge_map import choose
+
+            if stats.agent is None:
+                stats.agent = make_agent(
+                    os.environ.get("ISLE_BRIDGE_AI", "greedy_win"), seed=rng.getrandbits(32)
+                )
+            color = msg.get("color") or stats.my_color
+            action, fell_back = choose(
+                stats.board, state, actions, stats.agent, color, seed=rng.getrandbits(32)
+            )
+            stats.fallbacks += int(fell_back)
+            return action
+        except Exception as exc:
+            stats.errors += 1
+            print(f"[{NAME}] こちらの AI で選べなかった: {exc!r}", file=sys.stderr)
+    return pick_action(state, actions, rng)
 
 
 def handle(msg: dict[str, Any], rng: random.Random, stats: Stats) -> dict[str, Any] | None:
@@ -117,11 +148,18 @@ def handle(msg: dict[str, Any], rng: random.Random, stats: Stats) -> dict[str, A
     if kind == "before":
         stats.games += 1
         stats.my_color = msg.get("color")
+        stats.board = None
+        try:
+            from .bridge_map import BoardMap
+
+            stats.board = BoardMap((msg.get("state") or {})["map"])
+        except Exception as exc:  # 盤が写せなくても対局は続ける（簡単な決まりで打つ）
+            print(f"[{NAME}] 盤を写せなかった: {exc!r}", file=sys.stderr)
         return None
     if kind == "decide":
         t0 = time.perf_counter()
         actions = msg.get("playable_actions") or []
-        action = pick_action(msg.get("state") or {}, actions, rng)
+        action = ai_action(msg, actions, rng, stats)
         ms = (time.perf_counter() - t0) * 1000
         stats.decides += 1
         stats.total_ms += ms
