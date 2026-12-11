@@ -1,0 +1,15 @@
+
+[notice] A new release of pip is available: 26.3 -> 26.3.1
+[notice] To update, run: pip install --upgrade pip
+Name: catanatron
+Version: 3.3.0
+ai: greedy_win  games_per_seat: 5
+seat0 players=ISLE:timeout_ms=5000,AB:2,AB:2,AB:2 secs=58 forfeits=0 bridge_errors_logged=0
+  [isle-bridge] games=5 decides=342 avg_ms=1.7 max_ms=94.0 fallbacks=0 errors=0 wins={"ORANGE": 1, "BLUE": 2, "me": 2}
+seat1 players=AB:2,ISLE:timeout_ms=5000,AB:2,AB:2 secs=60 forfeits=0 bridge_errors_logged=0
+  [isle-bridge] games=5 decides=299 avg_ms=2.3 max_ms=362.8 fallbacks=0 errors=0 wins={"ORANGE": 2, "RED": 1, "me": 2}
+seat2 players=AB:2,AB:2,ISLE:timeout_ms=5000,AB:2 secs=73 forfeits=0 bridge_errors_logged=0
+  [isle-bridge] games=5 decides=284 avg_ms=11.6 max_ms=1913.0 fallbacks=0 errors=0 wins={"RED": 3, "BLUE": 1, "me": 1}
+seat3 players=AB:2,AB:2,AB:2,ISLE:timeout_ms=5000 secs=50 forfeits=0 bridge_errors_logged=0
+  [isle-bridge] games=5 decides=303 avg_ms=3.9 max_ms=740.2 fallbacks=0 errors=0 wins={"me": 2, "BLUE": 2, "RED": 1}
+total: games=20 my_wins=7 fallbacks=0 errors=0

@@ -1,0 +1,36 @@
+[isle-bridge] games=1 decides=40 avg_ms=1.2 max_ms=4.2 fallbacks=0 errors=0 wins={"RED": 1}
+[isle-bridge] games=2 decides=99 avg_ms=1.5 max_ms=42.2 fallbacks=0 errors=0 wins={"RED": 1, "BLUE": 1}
+[isle-bridge] games=3 decides=142 avg_ms=1.4 max_ms=42.2 fallbacks=0 errors=0 wins={"RED": 2, "BLUE": 1}
+[isle-bridge] games=4 decides=209 avg_ms=1.3 max_ms=42.2 fallbacks=0 errors=0 wins={"RED": 3, "BLUE": 1}
+[isle-bridge] games=5 decides=284 avg_ms=11.6 max_ms=1913.0 fallbacks=0 errors=0 wins={"RED": 3, "BLUE": 1, "me": 1}
+Playing 5 games...                                          ━━━━━━━ 100% 0:00:00
+AlphaBetaPlayer:RED(depth=2,value_fn=base,prunning=False)   ━━━━     60%        
+AlphaBetaPlayer:BLUE(depth=2,value_fn=base,prunning=False)  ━        20%        
+ISLE:ORANGE(timeout_ms=5000)                                ━        20%        
+AlphaBetaPlayer:WHITE(depth=2,value_fn=base,prunning=False)           0%        
+                                  Last 5 Games                                  
+    ╷               ╷       ╷        ╷         ╷           ╷          ╷         
+  # │ SEATING       │ TURNS │ RED VP │ BLUE VP │ ORANGE VP │ WHITE VP │ WINNER  
+╶───┼───────────────┼───────┼────────┼─────────┼───────────┼──────────┼────────╴
+  1 │ RED,WHITE,OR… │    78 │     10 │       3 │         7 │        7 │ RED     
+  2 │ RED,BLUE,ORA… │    83 │      5 │      10 │         9 │        5 │ BLUE    
+  3 │ BLUE,WHITE,R… │    72 │     10 │       6 │         4 │        2 │ RED     
+  4 │ WHITE,BLUE,O… │    93 │     10 │       6 │         4 │        7 │ RED     
+  5 │ RED,BLUE,ORA… │    84 │      8 │       6 │        10 │        6 │ ORANGE  
+    ╵               ╵       ╵        ╵         ╵           ╵          ╵         
+                                 Player Summary                                 
+                                                              ╷ ╷  ╷ ╷  ╷ ╷  ╷  
+                                                              │ │  │ │  │ │  │  
+╶─────────────────────────────────────────────────────────────┼─┼──┼─┼──┼─┼──┼─╴
+  AlphaBetaPlayer:RED(depth=2,value_fn=base,prunning=False)   │ │  │ │  │ │  │  
+  AlphaBetaPlayer:BLUE(depth=2,value_fn=base,prunning=False)  │ │  │ │  │ │  │  
+  ISLE:ORANGE(timeout_ms=5000)                                │ │  │ │  │ │  │  
+  AlphaBetaPlayer:WHITE(depth=2,value_fn=base,prunning=False) │ │  │ │  │ │  │  
+                                                              ╵ ╵  ╵ ╵  ╵ ╵  ╵  
+              Game Summary              
+            ╷           ╷               
+  AVG TICKS │ AVG TURNS │ AVG DURATION  
+╶───────────┼───────────┼──────────────╴
+     303.20 │     82.00 │  14.363 secs  
+            ╵           ╵               
+json files saved at: /home/runner/work/_temp/out/r-011-20261211/games_seat2

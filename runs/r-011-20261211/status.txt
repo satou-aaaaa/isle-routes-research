@@ -1,0 +1,5 @@
+finished: 2026-12-11T05:35Z
+exit_code: 0
+commit: 473352bbd15b57d261a89b25506c3ee3f426c45e
+run: https://github.com/satou-aaaaa/isle-routes-research/actions/runs/48721164610
+command: bash scripts/bridge_match.sh 5 greedy_win
