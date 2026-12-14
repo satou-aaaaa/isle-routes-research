@@ -2,6 +2,26 @@
 
 新しい順。勝率は4人戦で、基準は 25%。席は入れ替えて同じ盤を全員が全部の席で打つ（`scripts/run_match.py`・`scripts/gate.py`）。
 
+## 2026-12-14 R-011 橋渡しで比較相手と20局打つ（Actions で）
+
+| 並び（`--players`、こちら＝ISLE:timeout_ms=5000、ほか AlphaBeta 深さ2） | 局 | こちらの勝ち | 置き換え | fallbacks・errors | 1手の平均・最大 | 時間 |
+|---|---|---|---|---|---|---|
+| ISLE,AB,AB,AB | 5 | 2 | 0 | 0・0 | 1.7ms・94ms | 58秒 |
+| AB,ISLE,AB,AB | 5 | 2 | 0 | 0・0 | 2.3ms・363ms | 60秒 |
+| AB,AB,ISLE,AB | 5 | 1 | 0 | 0・0 | 11.6ms・1913ms | 73秒 |
+| AB,AB,AB,ISLE | 5 | 2 | 0 | 0・0 | 3.9ms・740ms | 50秒 |
+| 計 | **20** | **7（35%、95%の幅 18〜57%）** | **0** | **0・0** | | 約4分 |
+
+- 結論: **完了**。比較相手（catanatron 3.3.0、コミット ecf9311）を Actions の research-run.yml で入れ、
+  こちらの AI（greedy_win、橋渡し `python -m isle.bridge`）1人＋AlphaBeta 3人で20局を最後まで打った。
+  相手が時間切れ・反則で乱数の手に置き換えた回数は0、こちらが写せずに代わりの手にした回数（fallbacks）・落ちた回数（errors）も0。
+  20局とも勝ち負けが付いた（58〜111手番）。
+- 勝ちは 7/20（35%）だが、20局では幅が広く（18〜57%）25%と区別できない。強さの比べは R-012（400局）で行う。
+- 気づいたこと: 比較相手の CLI は局ごとに座る順（SEATING）を混ぜるので、`--players` の並びは「色」を変えるだけで、席の順は局ごとに乱数になる。
+  R-012 では並びを回す意味は薄く、局数を増やせば席の偏りは平均される。1手の最大 1.9 秒は持ち時間 5 秒の内に収まった。
+- 再現: research-run.yml で `bash scripts/bridge_match.sh 5 greedy_win`（結果はブランチ research-results の `runs/r-011-20261211/`、
+  実行 https://github.com/satou-aaaaa/isle-routes-research/actions/runs/48721164610 ）
+
 ## 2026-12-08 R-010 比較相手の盤・局面・手をこちらに写し、こちらの AI に打たせる
 
 | 確かめたこと（R-015 の記録 `runs/r015-20261202/` から切り出した例、tests/test_bridge_map.py） | 結果 |
