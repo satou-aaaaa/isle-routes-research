@@ -1,0 +1,5 @@
+finished: 2026-12-17T05:50Z
+exit_code: 0
+commit: 923ccf559c7d79339bf01b9d3e2a33cc53e3c3d8
+run: https://github.com/satou-aaaaa/isle-routes-research/actions/runs/49984050741
+command: bash scripts/bridge_r012.sh isle 55 mcts
