@@ -1,0 +1,8 @@
+mode: isle  ai: mcts  shard: 3  games: 55  players: AB:2,AB:2,AB:2,ISLE:timeout_ms=5000
+secs=1400 parts=6 forfeits=0 bridge_errors_logged=0
+isle: 勝ち 24/55 = 43.6%（95%の幅 30.5〜56.7%）  勝者なし 0
+  座った順 1: 4/11 = 36.4%（95%の幅 7.9〜64.8%）
+  座った順 2: 11/17 = 64.7%（95%の幅 42.0〜87.4%）
+  座った順 3: 4/11 = 36.4%（95%の幅 7.9〜64.8%）
+  座った順 4: 5/16 = 31.2%（95%の幅 8.5〜54.0%）
+  fallbacks=0 errors=0 decides=2580 avg_ms=110.7 max_ms=679.6
