@@ -1,0 +1,321 @@
+[isle-bridge] game seat=3 color=RED winner=WHITE
+[isle-bridge] games=1 decides=22 avg_ms=97.5 max_ms=258.9 fallbacks=0 errors=0 wins={"WHITE": 1}
+[isle-bridge] game seat=0 color=RED winner=ORANGE
+[isle-bridge] games=2 decides=81 avg_ms=61.2 max_ms=258.9 fallbacks=0 errors=0 wins={"WHITE": 1, "ORANGE": 1}
+[isle-bridge] game seat=2 color=RED winner=RED
+[isle-bridge] games=3 decides=179 avg_ms=52.9 max_ms=258.9 fallbacks=0 errors=0 wins={"WHITE": 1, "ORANGE": 1, "me": 1}
+[isle-bridge] game seat=3 color=RED winner=RED
+[isle-bridge] games=4 decides=240 avg_ms=50.8 max_ms=258.9 fallbacks=0 errors=0 wins={"WHITE": 1, "ORANGE": 1, "me": 2}
+[isle-bridge] game seat=1 color=RED winner=WHITE
+[isle-bridge] games=5 decides=283 avg_ms=53.1 max_ms=299.9 fallbacks=0 errors=0 wins={"WHITE": 2, "ORANGE": 1, "me": 2}
+[isle-bridge] game seat=1 color=RED winner=RED
+[isle-bridge] games=6 decides=340 avg_ms=53.1 max_ms=299.9 fallbacks=0 errors=0 wins={"WHITE": 2, "ORANGE": 1, "me": 3}
+[isle-bridge] game seat=2 color=RED winner=RED
+[isle-bridge] games=7 decides=387 avg_ms=53.2 max_ms=299.9 fallbacks=0 errors=0 wins={"WHITE": 2, "ORANGE": 1, "me": 4}
+[isle-bridge] game seat=0 color=RED winner=RED
+[isle-bridge] games=8 decides=464 avg_ms=56.7 max_ms=299.9 fallbacks=0 errors=0 wins={"WHITE": 2, "ORANGE": 1, "me": 5}
+[isle-bridge] game seat=0 color=RED winner=ORANGE
+[isle-bridge] games=9 decides=490 avg_ms=57.3 max_ms=299.9 fallbacks=0 errors=0 wins={"WHITE": 2, "ORANGE": 2, "me": 5}
+[isle-bridge] game seat=2 color=RED winner=BLUE
+[isle-bridge] games=10 decides=518 avg_ms=59.5 max_ms=366.8 fallbacks=0 errors=0 wins={"WHITE": 2, "ORANGE": 2, "me": 5, "BLUE": 1}
+Playing 10 games...                                          ━━━━━━ 100% 0:00:00
+ISLE:RED(timeout_ms=5000)                                    ━━━     50%        
+AlphaBetaPlayer:BLUE(depth=2,value_fn=base,prunning=False)   ╸       10%        
+AlphaBetaPlayer:ORANGE(depth=2,value_fn=base,prunning=False) ━       20%        
+AlphaBetaPlayer:WHITE(depth=2,value_fn=base,prunning=False)  ━       20%        
+                                 Last 10 Games                                  
+     ╷              ╷       ╷        ╷         ╷           ╷          ╷         
+   # │ SEATING      │ TURNS │ RED VP │ BLUE VP │ ORANGE VP │ WHITE VP │ WINNER  
+╶────┼──────────────┼───────┼────────┼─────────┼───────────┼──────────┼────────╴
+   1 │ BLUE,ORANGE… │    68 │      5 │       7 │         4 │       10 │ WHITE   
+   2 │ RED,BLUE,WH… │   101 │      8 │       6 │        10 │        6 │ ORANGE  
+   3 │ BLUE,ORANGE… │   124 │     10 │       5 │         7 │        5 │ RED     
+   4 │ BLUE,WHITE,… │    97 │     10 │       6 │         4 │        8 │ RED     
+   5 │ ORANGE,RED,… │    81 │      8 │       7 │         6 │       10 │ WHITE   
+   6 │ BLUE,RED,WH… │    87 │     10 │       4 │         7 │        5 │ RED     
+   7 │ ORANGE,BLUE… │    76 │     10 │       6 │         3 │        6 │ RED     
+   8 │ RED,WHITE,O… │    94 │     10 │       7 │         9 │        4 │ RED     
+   9 │ RED,WHITE,B… │    85 │      6 │       7 │        10 │        6 │ ORANGE  
+  10 │ WHITE,BLUE,… │    67 │      5 │      10 │         9 │        5 │ BLUE    
+     ╵              ╵       ╵        ╵         ╵           ╵          ╵         
+                                 Player Summary                                 
+                                                               ╷ ╷ ╷ ╷  ╷ ╷  ╷  
+                                                               │ │ │ │  │ │  │  
+╶──────────────────────────────────────────────────────────────┼─┼─┼─┼──┼─┼──┼─╴
+  ISLE:RED(timeout_ms=5000)                                    │ │ │ │  │ │  │  
+  AlphaBetaPlayer:BLUE(depth=2,value_fn=base,prunning=False)   │ │ │ │  │ │  │  
+  AlphaBetaPlayer:ORANGE(depth=2,value_fn=base,prunning=False) │ │ │ │  │ │  │  
+  AlphaBetaPlayer:WHITE(depth=2,value_fn=base,prunning=False)  │ │ │ │  │ │  │  
+                                                               ╵ ╵ ╵ ╵  ╵ ╵  ╵  
+              Game Summary              
+            ╷           ╷               
+  AVG TICKS │ AVG TURNS │ AVG DURATION  
+╶───────────┼───────────┼──────────────╴
+     319.90 │     88.00 │  16.006 secs  
+            ╵           ╵               
+json files saved at: /home/runner/work/_temp/out/r012-isle-20261217-0/games
+[isle-bridge] game seat=2 color=RED winner=ORANGE
+[isle-bridge] games=1 decides=23 avg_ms=70.2 max_ms=201.9 fallbacks=0 errors=0 wins={"ORANGE": 1}
+[isle-bridge] game seat=0 color=RED winner=BLUE
+[isle-bridge] games=2 decides=78 avg_ms=66.5 max_ms=239.5 fallbacks=0 errors=0 wins={"ORANGE": 1, "BLUE": 1}
+[isle-bridge] game seat=2 color=RED winner=ORANGE
+[isle-bridge] games=3 decides=122 avg_ms=77.8 max_ms=287.2 fallbacks=0 errors=0 wins={"ORANGE": 2, "BLUE": 1}
+[isle-bridge] game seat=2 color=RED winner=RED
+[isle-bridge] games=4 decides=176 avg_ms=70.6 max_ms=287.2 fallbacks=0 errors=0 wins={"ORANGE": 2, "BLUE": 1, "me": 1}
+[isle-bridge] game seat=3 color=RED winner=WHITE
+[isle-bridge] games=5 decides=220 avg_ms=66.3 max_ms=287.2 fallbacks=0 errors=0 wins={"ORANGE": 2, "BLUE": 1, "me": 1, "WHITE": 1}
+[isle-bridge] game seat=2 color=RED winner=RED
+[isle-bridge] games=6 decides=252 avg_ms=65.6 max_ms=287.2 fallbacks=0 errors=0 wins={"ORANGE": 2, "BLUE": 1, "me": 2, "WHITE": 1}
+[isle-bridge] game seat=2 color=RED winner=RED
+[isle-bridge] games=7 decides=303 avg_ms=63.6 max_ms=287.2 fallbacks=0 errors=0 wins={"ORANGE": 2, "BLUE": 1, "me": 3, "WHITE": 1}
+[isle-bridge] game seat=0 color=RED winner=RED
+[isle-bridge] games=8 decides=365 avg_ms=62.4 max_ms=287.2 fallbacks=0 errors=0 wins={"ORANGE": 2, "BLUE": 1, "me": 4, "WHITE": 1}
+[isle-bridge] game seat=2 color=RED winner=RED
+[isle-bridge] games=9 decides=412 avg_ms=59.0 max_ms=287.2 fallbacks=0 errors=0 wins={"ORANGE": 2, "BLUE": 1, "me": 5, "WHITE": 1}
+[isle-bridge] game seat=0 color=RED winner=RED
+[isle-bridge] games=10 decides=469 avg_ms=58.2 max_ms=287.2 fallbacks=0 errors=0 wins={"ORANGE": 2, "BLUE": 1, "me": 6, "WHITE": 1}
+Playing 10 games...                                          ━━━━━━ 100% 0:00:00
+ISLE:RED(timeout_ms=5000)                                    ━━━╸    60%        
+AlphaBetaPlayer:BLUE(depth=2,value_fn=base,prunning=False)   ╸       10%        
+AlphaBetaPlayer:ORANGE(depth=2,value_fn=base,prunning=False) ━       20%        
+AlphaBetaPlayer:WHITE(depth=2,value_fn=base,prunning=False)  ╸       10%        
+                                 Last 10 Games                                  
+     ╷              ╷       ╷        ╷         ╷           ╷          ╷         
+   # │ SEATING      │ TURNS │ RED VP │ BLUE VP │ ORANGE VP │ WHITE VP │ WINNER  
+╶────┼──────────────┼───────┼────────┼─────────┼───────────┼──────────┼────────╴
+   1 │ ORANGE,BLUE… │    66 │      4 │       3 │        10 │        3 │ ORANGE  
+   2 │ RED,WHITE,O… │    81 │      9 │      10 │         6 │        3 │ BLUE    
+   3 │ BLUE,WHITE,… │    73 │      8 │       7 │        10 │        7 │ ORANGE  
+   4 │ WHITE,BLUE,… │    84 │     10 │       9 │         8 │        4 │ RED     
+   5 │ BLUE,ORANGE… │    96 │      6 │       9 │         8 │       10 │ WHITE   
+   6 │ ORANGE,BLUE… │    76 │     10 │       4 │         4 │        2 │ RED     
+   7 │ ORANGE,WHIT… │    68 │     10 │       4 │         3 │        2 │ RED     
+   8 │ RED,WHITE,B… │    86 │     11 │       5 │         6 │        5 │ RED     
+   9 │ ORANGE,BLUE… │    64 │     10 │       8 │         3 │        3 │ RED     
+  10 │ RED,BLUE,OR… │    90 │     10 │       3 │         6 │        8 │ RED     
+     ╵              ╵       ╵        ╵         ╵           ╵          ╵         
+                                 Player Summary                                 
+                                                               ╷ ╷ ╷ ╷  ╷ ╷  ╷  
+                                                               │ │ │ │  │ │  │  
+╶──────────────────────────────────────────────────────────────┼─┼─┼─┼──┼─┼──┼─╴
+  ISLE:RED(timeout_ms=5000)                                    │ │ │ │  │ │  │  
+  AlphaBetaPlayer:BLUE(depth=2,value_fn=base,prunning=False)   │ │ │ │  │ │  │  
+  AlphaBetaPlayer:ORANGE(depth=2,value_fn=base,prunning=False) │ │ │ │  │ │  │  
+  AlphaBetaPlayer:WHITE(depth=2,value_fn=base,prunning=False)  │ │ │ │  │ │  │  
+                                                               ╵ ╵ ╵ ╵  ╵ ╵  ╵  
+              Game Summary              
+            ╷           ╷               
+  AVG TICKS │ AVG TURNS │ AVG DURATION  
+╶───────────┼───────────┼──────────────╴
+     280.00 │     78.40 │  12.791 secs  
+            ╵           ╵               
+json files saved at: /home/runner/work/_temp/out/r012-isle-20261217-0/games
+[isle-bridge] game seat=3 color=RED winner=RED
+[isle-bridge] games=1 decides=50 avg_ms=44.9 max_ms=176.7 fallbacks=0 errors=0 wins={"me": 1}
+[isle-bridge] game seat=2 color=RED winner=RED
+[isle-bridge] games=2 decides=94 avg_ms=41.7 max_ms=176.7 fallbacks=0 errors=0 wins={"me": 2}
+[isle-bridge] game seat=1 color=RED winner=RED
+[isle-bridge] games=3 decides=148 avg_ms=53.3 max_ms=284.0 fallbacks=0 errors=0 wins={"me": 3}
+[isle-bridge] game seat=3 color=RED winner=ORANGE
+[isle-bridge] games=4 decides=195 avg_ms=66.4 max_ms=534.2 fallbacks=0 errors=0 wins={"me": 3, "ORANGE": 1}
+[isle-bridge] game seat=0 color=RED winner=RED
+[isle-bridge] games=5 decides=231 avg_ms=68.1 max_ms=534.2 fallbacks=0 errors=0 wins={"me": 4, "ORANGE": 1}
+[isle-bridge] game seat=0 color=RED winner=RED
+[isle-bridge] games=6 decides=272 avg_ms=69.5 max_ms=534.2 fallbacks=0 errors=0 wins={"me": 5, "ORANGE": 1}
+[isle-bridge] game seat=2 color=RED winner=RED
+[isle-bridge] games=7 decides=321 avg_ms=66.5 max_ms=534.2 fallbacks=0 errors=0 wins={"me": 6, "ORANGE": 1}
+[isle-bridge] game seat=1 color=RED winner=RED
+[isle-bridge] games=8 decides=372 avg_ms=63.4 max_ms=534.2 fallbacks=0 errors=0 wins={"me": 7, "ORANGE": 1}
+[isle-bridge] game seat=3 color=RED winner=BLUE
+[isle-bridge] games=9 decides=416 avg_ms=67.2 max_ms=534.2 fallbacks=0 errors=0 wins={"me": 7, "ORANGE": 1, "BLUE": 1}
+[isle-bridge] game seat=3 color=RED winner=RED
+[isle-bridge] games=10 decides=456 avg_ms=68.2 max_ms=534.2 fallbacks=0 errors=0 wins={"me": 8, "ORANGE": 1, "BLUE": 1}
+Playing 10 games...                                          ━━━━━━ 100% 0:00:00
+ISLE:RED(timeout_ms=5000)                                    ━━━━╸   80%        
+AlphaBetaPlayer:BLUE(depth=2,value_fn=base,prunning=False)   ╸       10%        
+AlphaBetaPlayer:ORANGE(depth=2,value_fn=base,prunning=False) ╸       10%        
+AlphaBetaPlayer:WHITE(depth=2,value_fn=base,prunning=False)           0%        
+                                 Last 10 Games                                  
+     ╷              ╷       ╷        ╷         ╷           ╷          ╷         
+   # │ SEATING      │ TURNS │ RED VP │ BLUE VP │ ORANGE VP │ WHITE VP │ WINNER  
+╶────┼──────────────┼───────┼────────┼─────────┼───────────┼──────────┼────────╴
+   1 │ ORANGE,WHIT… │    69 │     10 │       3 │         2 │        3 │ RED     
+   2 │ ORANGE,WHIT… │    68 │     10 │       2 │         4 │        4 │ RED     
+   3 │ WHITE,RED,B… │    71 │     10 │       5 │         5 │        6 │ RED     
+   4 │ ORANGE,WHIT… │   110 │      9 │       4 │        10 │        7 │ ORANGE  
+   5 │ RED,ORANGE,… │    70 │     10 │       4 │         3 │        3 │ RED     
+   6 │ RED,WHITE,O… │    62 │     10 │       7 │         4 │        5 │ RED     
+   7 │ ORANGE,WHIT… │    72 │     10 │       4 │         5 │        7 │ RED     
+   8 │ ORANGE,RED,… │    87 │     10 │       6 │         9 │        5 │ RED     
+   9 │ BLUE,ORANGE… │    58 │      5 │      10 │         6 │        5 │ BLUE    
+  10 │ WHITE,ORANG… │    81 │     10 │       6 │         6 │        5 │ RED     
+     ╵              ╵       ╵        ╵         ╵           ╵          ╵         
+                                 Player Summary                                 
+                                                               ╷ ╷ ╷ ╷  ╷ ╷  ╷  
+                                                               │ │ │ │  │ │  │  
+╶──────────────────────────────────────────────────────────────┼─┼─┼─┼──┼─┼──┼─╴
+  ISLE:RED(timeout_ms=5000)                                    │ │ │ │  │ │  │  
+  AlphaBetaPlayer:BLUE(depth=2,value_fn=base,prunning=False)   │ │ │ │  │ │  │  
+  AlphaBetaPlayer:ORANGE(depth=2,value_fn=base,prunning=False) │ │ │ │  │ │  │  
+  AlphaBetaPlayer:WHITE(depth=2,value_fn=base,prunning=False)  │ │ │ │  │ │  │  
+                                                               ╵ ╵ ╵ ╵  ╵ ╵  ╵  
+              Game Summary              
+            ╷           ╷               
+  AVG TICKS │ AVG TURNS │ AVG DURATION  
+╶───────────┼───────────┼──────────────╴
+     255.20 │     74.80 │  12.465 secs  
+            ╵           ╵               
+json files saved at: /home/runner/work/_temp/out/r012-isle-20261217-0/games
+[isle-bridge] game seat=1 color=RED winner=ORANGE
+[isle-bridge] games=1 decides=41 avg_ms=76.6 max_ms=263.1 fallbacks=0 errors=0 wins={"ORANGE": 1}
+[isle-bridge] game seat=2 color=RED winner=BLUE
+[isle-bridge] games=2 decides=66 avg_ms=71.3 max_ms=263.1 fallbacks=0 errors=0 wins={"ORANGE": 1, "BLUE": 1}
+[isle-bridge] game seat=2 color=RED winner=RED
+[isle-bridge] games=3 decides=155 avg_ms=66.2 max_ms=332.6 fallbacks=0 errors=0 wins={"ORANGE": 1, "BLUE": 1, "me": 1}
+[isle-bridge] game seat=0 color=RED winner=RED
+[isle-bridge] games=4 decides=230 avg_ms=65.0 max_ms=332.6 fallbacks=0 errors=0 wins={"ORANGE": 1, "BLUE": 1, "me": 2}
+[isle-bridge] game seat=2 color=RED winner=RED
+[isle-bridge] games=5 decides=268 avg_ms=64.4 max_ms=332.6 fallbacks=0 errors=0 wins={"ORANGE": 1, "BLUE": 1, "me": 3}
+[isle-bridge] game seat=1 color=RED winner=RED
+[isle-bridge] games=6 decides=314 avg_ms=68.9 max_ms=341.3 fallbacks=0 errors=0 wins={"ORANGE": 1, "BLUE": 1, "me": 4}
+[isle-bridge] game seat=1 color=RED winner=RED
+[isle-bridge] games=7 decides=369 avg_ms=67.4 max_ms=343.7 fallbacks=0 errors=0 wins={"ORANGE": 1, "BLUE": 1, "me": 5}
+[isle-bridge] game seat=0 color=RED winner=ORANGE
+[isle-bridge] games=8 decides=429 avg_ms=72.9 max_ms=343.7 fallbacks=0 errors=0 wins={"ORANGE": 2, "BLUE": 1, "me": 5}
+[isle-bridge] game seat=1 color=RED winner=WHITE
+[isle-bridge] games=9 decides=451 avg_ms=71.9 max_ms=343.7 fallbacks=0 errors=0 wins={"ORANGE": 2, "BLUE": 1, "me": 5, "WHITE": 1}
+[isle-bridge] game seat=2 color=RED winner=RED
+[isle-bridge] games=10 decides=497 avg_ms=70.2 max_ms=343.7 fallbacks=0 errors=0 wins={"ORANGE": 2, "BLUE": 1, "me": 6, "WHITE": 1}
+Playing 10 games...                                          ━━━━━━ 100% 0:00:00
+ISLE:RED(timeout_ms=5000)                                    ━━━╸    60%        
+AlphaBetaPlayer:BLUE(depth=2,value_fn=base,prunning=False)   ╸       10%        
+AlphaBetaPlayer:ORANGE(depth=2,value_fn=base,prunning=False) ━       20%        
+AlphaBetaPlayer:WHITE(depth=2,value_fn=base,prunning=False)  ╸       10%        
+                                 Last 10 Games                                  
+     ╷              ╷       ╷        ╷         ╷           ╷          ╷         
+   # │ SEATING      │ TURNS │ RED VP │ BLUE VP │ ORANGE VP │ WHITE VP │ WINNER  
+╶────┼──────────────┼───────┼────────┼─────────┼───────────┼──────────┼────────╴
+   1 │ ORANGE,RED,… │    86 │      7 │       7 │        10 │        6 │ ORANGE  
+   2 │ BLUE,WHITE,… │    54 │      4 │      10 │         8 │        2 │ BLUE    
+   3 │ BLUE,WHITE,… │   124 │     10 │       7 │         9 │        5 │ RED     
+   4 │ RED,ORANGE,… │   114 │     10 │       6 │         7 │        7 │ RED     
+   5 │ ORANGE,WHIT… │    72 │     10 │       6 │         3 │        3 │ RED     
+   6 │ WHITE,RED,B… │    79 │     10 │       4 │         7 │        4 │ RED     
+   7 │ BLUE,RED,WH… │    87 │     10 │       3 │         3 │        8 │ RED     
+   8 │ RED,BLUE,OR… │   100 │      9 │       6 │        10 │        8 │ ORANGE  
+   9 │ ORANGE,RED,… │    64 │      4 │       5 │         4 │       10 │ WHITE   
+  10 │ WHITE,ORANG… │    72 │     10 │       4 │         4 │        3 │ RED     
+     ╵              ╵       ╵        ╵         ╵           ╵          ╵         
+                                 Player Summary                                 
+                                                               ╷ ╷ ╷ ╷  ╷ ╷  ╷  
+                                                               │ │ │ │  │ │  │  
+╶──────────────────────────────────────────────────────────────┼─┼─┼─┼──┼─┼──┼─╴
+  ISLE:RED(timeout_ms=5000)                                    │ │ │ │  │ │  │  
+  AlphaBetaPlayer:BLUE(depth=2,value_fn=base,prunning=False)   │ │ │ │  │ │  │  
+  AlphaBetaPlayer:ORANGE(depth=2,value_fn=base,prunning=False) │ │ │ │  │ │  │  
+  AlphaBetaPlayer:WHITE(depth=2,value_fn=base,prunning=False)  │ │ │ │  │ │  │  
+                                                               ╵ ╵ ╵ ╵  ╵ ╵  ╵  
+              Game Summary              
+            ╷           ╷               
+  AVG TICKS │ AVG TURNS │ AVG DURATION  
+╶───────────┼───────────┼──────────────╴
+     300.30 │     85.20 │  16.465 secs  
+            ╵           ╵               
+json files saved at: /home/runner/work/_temp/out/r012-isle-20261217-0/games
+[isle-bridge] game seat=3 color=RED winner=BLUE
+[isle-bridge] games=1 decides=44 avg_ms=62.2 max_ms=214.1 fallbacks=0 errors=0 wins={"BLUE": 1}
+[isle-bridge] game seat=3 color=RED winner=RED
+[isle-bridge] games=2 decides=81 avg_ms=64.0 max_ms=214.1 fallbacks=0 errors=0 wins={"BLUE": 1, "me": 1}
+[isle-bridge] game seat=1 color=RED winner=ORANGE
+[isle-bridge] games=3 decides=97 avg_ms=66.6 max_ms=214.1 fallbacks=0 errors=0 wins={"BLUE": 1, "me": 1, "ORANGE": 1}
+[isle-bridge] game seat=2 color=RED winner=RED
+[isle-bridge] games=4 decides=154 avg_ms=56.7 max_ms=214.1 fallbacks=0 errors=0 wins={"BLUE": 1, "me": 2, "ORANGE": 1}
+[isle-bridge] game seat=2 color=RED winner=BLUE
+[isle-bridge] games=5 decides=199 avg_ms=57.1 max_ms=264.1 fallbacks=0 errors=0 wins={"BLUE": 2, "me": 2, "ORANGE": 1}
+[isle-bridge] game seat=3 color=RED winner=ORANGE
+[isle-bridge] games=6 decides=241 avg_ms=57.3 max_ms=264.1 fallbacks=0 errors=0 wins={"BLUE": 2, "me": 2, "ORANGE": 2}
+[isle-bridge] game seat=3 color=RED winner=ORANGE
+[isle-bridge] games=7 decides=333 avg_ms=55.6 max_ms=324.4 fallbacks=0 errors=0 wins={"BLUE": 2, "me": 2, "ORANGE": 3}
+[isle-bridge] game seat=3 color=RED winner=RED
+[isle-bridge] games=8 decides=387 avg_ms=59.2 max_ms=324.4 fallbacks=0 errors=0 wins={"BLUE": 2, "me": 3, "ORANGE": 3}
+[isle-bridge] game seat=1 color=RED winner=ORANGE
+[isle-bridge] games=9 decides=405 avg_ms=58.8 max_ms=324.4 fallbacks=0 errors=0 wins={"BLUE": 2, "me": 3, "ORANGE": 4}
+[isle-bridge] game seat=3 color=RED winner=RED
+[isle-bridge] games=10 decides=466 avg_ms=56.1 max_ms=422.0 fallbacks=0 errors=0 wins={"BLUE": 2, "me": 4, "ORANGE": 4}
+Playing 10 games...                                          ━━━━━━ 100% 0:00:00
+ISLE:RED(timeout_ms=5000)                                    ━━      40%        
+AlphaBetaPlayer:BLUE(depth=2,value_fn=base,prunning=False)   ━       20%        
+AlphaBetaPlayer:ORANGE(depth=2,value_fn=base,prunning=False) ━━      40%        
+AlphaBetaPlayer:WHITE(depth=2,value_fn=base,prunning=False)           0%        
+                                 Last 10 Games                                  
+     ╷              ╷       ╷        ╷         ╷           ╷          ╷         
+   # │ SEATING      │ TURNS │ RED VP │ BLUE VP │ ORANGE VP │ WHITE VP │ WINNER  
+╶────┼──────────────┼───────┼────────┼─────────┼───────────┼──────────┼────────╴
+   1 │ BLUE,ORANGE… │    94 │      7 │      10 │         6 │        4 │ BLUE    
+   2 │ WHITE,BLUE,… │    73 │     10 │       4 │         3 │        4 │ RED     
+   3 │ BLUE,RED,WH… │    81 │      4 │       6 │        10 │        5 │ ORANGE  
+   4 │ WHITE,ORANG… │    92 │     11 │       6 │         7 │        6 │ RED     
+   5 │ WHITE,BLUE,… │    87 │      8 │      10 │         8 │        9 │ BLUE    
+   6 │ WHITE,BLUE,… │    68 │      9 │       4 │        10 │        4 │ ORANGE  
+   7 │ BLUE,ORANGE… │   127 │      9 │       9 │        10 │        9 │ ORANGE  
+   8 │ WHITE,ORANG… │   129 │     10 │       8 │         8 │        9 │ RED     
+   9 │ BLUE,RED,OR… │    60 │      4 │       2 │        10 │        7 │ ORANGE  
+  10 │ WHITE,ORANG… │    81 │     10 │       5 │         4 │        3 │ RED     
+     ╵              ╵       ╵        ╵         ╵           ╵          ╵         
+                                 Player Summary                                 
+                                                               ╷ ╷ ╷ ╷  ╷ ╷  ╷  
+                                                               │ │ │ │  │ │  │  
+╶──────────────────────────────────────────────────────────────┼─┼─┼─┼──┼─┼──┼─╴
+  ISLE:RED(timeout_ms=5000)                                    │ │ │ │  │ │  │  
+  AlphaBetaPlayer:BLUE(depth=2,value_fn=base,prunning=False)   │ │ │ │  │ │  │  
+  AlphaBetaPlayer:ORANGE(depth=2,value_fn=base,prunning=False) │ │ │ │  │ │  │  
+  AlphaBetaPlayer:WHITE(depth=2,value_fn=base,prunning=False)  │ │ │ │  │ │  │  
+                                                               ╵ ╵ ╵ ╵  ╵ ╵  ╵  
+              Game Summary              
+            ╷           ╷               
+  AVG TICKS │ AVG TURNS │ AVG DURATION  
+╶───────────┼───────────┼──────────────╴
+     318.00 │     89.20 │  15.815 secs  
+            ╵           ╵               
+json files saved at: /home/runner/work/_temp/out/r012-isle-20261217-0/games
+[isle-bridge] game seat=0 color=RED winner=RED
+[isle-bridge] games=1 decides=43 avg_ms=49.5 max_ms=199.1 fallbacks=0 errors=0 wins={"me": 1}
+[isle-bridge] game seat=1 color=RED winner=RED
+[isle-bridge] games=2 decides=90 avg_ms=71.4 max_ms=367.9 fallbacks=0 errors=0 wins={"me": 2}
+[isle-bridge] game seat=3 color=RED winner=RED
+[isle-bridge] games=3 decides=138 avg_ms=66.9 max_ms=367.9 fallbacks=0 errors=0 wins={"me": 3}
+[isle-bridge] game seat=0 color=RED winner=RED
+[isle-bridge] games=4 decides=178 avg_ms=60.6 max_ms=367.9 fallbacks=0 errors=0 wins={"me": 4}
+[isle-bridge] game seat=3 color=RED winner=RED
+[isle-bridge] games=5 decides=238 avg_ms=65.1 max_ms=367.9 fallbacks=0 errors=0 wins={"me": 5}
+Playing 5 games...                                           ━━━━━━ 100% 0:00:00
+ISLE:RED(timeout_ms=5000)                                    ━━━━━━ 100%        
+AlphaBetaPlayer:BLUE(depth=2,value_fn=base,prunning=False)            0%        
+AlphaBetaPlayer:ORANGE(depth=2,value_fn=base,prunning=False)          0%        
+AlphaBetaPlayer:WHITE(depth=2,value_fn=base,prunning=False)           0%        
+                                  Last 5 Games                                  
+    ╷               ╷       ╷        ╷         ╷           ╷          ╷         
+  # │ SEATING       │ TURNS │ RED VP │ BLUE VP │ ORANGE VP │ WHITE VP │ WINNER  
+╶───┼───────────────┼───────┼────────┼─────────┼───────────┼──────────┼────────╴
+  1 │ RED,WHITE,OR… │    66 │     10 │       7 │         3 │        3 │ RED     
+  2 │ ORANGE,RED,W… │    79 │     10 │       4 │         9 │        6 │ RED     
+  3 │ BLUE,WHITE,O… │    81 │     10 │       7 │         5 │        4 │ RED     
+  4 │ RED,ORANGE,B… │    46 │     10 │       3 │         4 │        2 │ RED     
+  5 │ WHITE,BLUE,O… │    89 │     10 │       9 │         6 │        7 │ RED     
+    ╵               ╵       ╵        ╵         ╵           ╵          ╵         
+                                 Player Summary                                 
+                                                               ╷ ╷ ╷ ╷  ╷ ╷  ╷  
+                                                               │ │ │ │  │ │  │  
+╶──────────────────────────────────────────────────────────────┼─┼─┼─┼──┼─┼──┼─╴
+  ISLE:RED(timeout_ms=5000)                                    │ │ │ │  │ │  │  
+  AlphaBetaPlayer:BLUE(depth=2,value_fn=base,prunning=False)   │ │ │ │  │ │  │  
+  AlphaBetaPlayer:ORANGE(depth=2,value_fn=base,prunning=False) │ │ │ │  │ │  │  
+  AlphaBetaPlayer:WHITE(depth=2,value_fn=base,prunning=False)  │ │ │ │  │ │  │  
+                                                               ╵ ╵ ╵ ╵  ╵ ╵  ╵  
+              Game Summary              
+            ╷           ╷               
+  AVG TICKS │ AVG TURNS │ AVG DURATION  
+╶───────────┼───────────┼──────────────╴
+     252.00 │     72.20 │  15.219 secs  
+            ╵           ╵               
+json files saved at: /home/runner/work/_temp/out/r012-isle-20261217-0/games
