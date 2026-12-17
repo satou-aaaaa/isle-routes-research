@@ -1,0 +1,360 @@
+Playing 10 games...                                          ━━━━━━ 100% 0:00:00
+AlphaBetaPlayer:RED(depth=2,value_fn=base,prunning=False)    ━       20%        
+AlphaBetaPlayer:BLUE(depth=2,value_fn=base,prunning=False)   ━━      40%        
+AlphaBetaPlayer:ORANGE(depth=2,value_fn=base,prunning=False) ━╸      30%        
+AlphaBetaPlayer:WHITE(depth=2,value_fn=base,prunning=False)  ╸       10%        
+                                 Last 10 Games                                  
+     ╷              ╷       ╷        ╷         ╷           ╷          ╷         
+   # │ SEATING      │ TURNS │ RED VP │ BLUE VP │ ORANGE VP │ WHITE VP │ WINNER  
+╶────┼──────────────┼───────┼────────┼─────────┼───────────┼──────────┼────────╴
+   1 │ BLUE,ORANGE… │    94 │      4 │      10 │         7 │        7 │ BLUE    
+   2 │ WHITE,ORANG… │   104 │      9 │      10 │         7 │        7 │ BLUE    
+   3 │ BLUE,RED,OR… │    62 │      8 │      10 │         4 │        6 │ BLUE    
+   4 │ RED,WHITE,O… │    57 │      4 │      10 │         4 │        3 │ BLUE    
+   5 │ WHITE,BLUE,… │    76 │     10 │       9 │         4 │        6 │ RED     
+   6 │ BLUE,RED,OR… │    85 │      4 │       4 │         7 │       10 │ WHITE   
+   7 │ WHITE,ORANG… │    91 │      6 │       7 │        10 │        9 │ ORANGE  
+   8 │ WHITE,RED,O… │    96 │      5 │       7 │        10 │        7 │ ORANGE  
+   9 │ BLUE,ORANGE… │    80 │     10 │       7 │         5 │        7 │ RED     
+  10 │ WHITE,ORANG… │    71 │      5 │       3 │        11 │        6 │ ORANGE  
+     ╵              ╵       ╵        ╵         ╵           ╵          ╵         
+                                 Player Summary                                 
+                                                               ╷ ╷ ╷ ╷  ╷ ╷  ╷  
+                                                               │ │ │ │  │ │  │  
+╶──────────────────────────────────────────────────────────────┼─┼─┼─┼──┼─┼──┼─╴
+  AlphaBetaPlayer:RED(depth=2,value_fn=base,prunning=False)    │ │ │ │  │ │  │  
+  AlphaBetaPlayer:BLUE(depth=2,value_fn=base,prunning=False)   │ │ │ │  │ │  │  
+  AlphaBetaPlayer:ORANGE(depth=2,value_fn=base,prunning=False) │ │ │ │  │ │  │  
+  AlphaBetaPlayer:WHITE(depth=2,value_fn=base,prunning=False)  │ │ │ │  │ │  │  
+                                                               ╵ ╵ ╵ ╵  ╵ ╵  ╵  
+              Game Summary              
+            ╷           ╷               
+  AVG TICKS │ AVG TURNS │ AVG DURATION  
+╶───────────┼───────────┼──────────────╴
+     295.50 │     81.60 │  19.765 secs  
+            ╵           ╵               
+json files saved at: /home/runner/work/_temp/out/r012-ab4-20261217-0/games
+Playing 10 games...                                          ━━━━━━ 100% 0:00:00
+AlphaBetaPlayer:RED(depth=2,value_fn=base,prunning=False)    ╸       10%        
+AlphaBetaPlayer:BLUE(depth=2,value_fn=base,prunning=False)   ━╸      30%        
+AlphaBetaPlayer:ORANGE(depth=2,value_fn=base,prunning=False) ━╸      30%        
+AlphaBetaPlayer:WHITE(depth=2,value_fn=base,prunning=False)  ━╸      30%        
+                                 Last 10 Games                                  
+     ╷              ╷       ╷        ╷         ╷           ╷          ╷         
+   # │ SEATING      │ TURNS │ RED VP │ BLUE VP │ ORANGE VP │ WHITE VP │ WINNER  
+╶────┼──────────────┼───────┼────────┼─────────┼───────────┼──────────┼────────╴
+   1 │ RED,BLUE,WH… │   129 │      4 │       9 │        10 │        9 │ ORANGE  
+   2 │ BLUE,RED,OR… │    75 │     10 │       5 │         8 │        6 │ RED     
+   3 │ BLUE,ORANGE… │   106 │      6 │      10 │         7 │        4 │ BLUE    
+   4 │ ORANGE,BLUE… │    97 │      4 │       6 │         9 │       10 │ WHITE   
+   5 │ BLUE,ORANGE… │   117 │      7 │       7 │         5 │       10 │ WHITE   
+   6 │ RED,BLUE,OR… │    60 │      4 │       4 │        10 │        3 │ ORANGE  
+   7 │ WHITE,RED,B… │    60 │      2 │      10 │         4 │        5 │ BLUE    
+   8 │ RED,ORANGE,… │    91 │      7 │       3 │        10 │        8 │ ORANGE  
+   9 │ BLUE,ORANGE… │    96 │      4 │       5 │         7 │       10 │ WHITE   
+  10 │ RED,ORANGE,… │    96 │      9 │      10 │         4 │        7 │ BLUE    
+     ╵              ╵       ╵        ╵         ╵           ╵          ╵         
+                                 Player Summary                                 
+                                                               ╷ ╷ ╷ ╷  ╷ ╷  ╷  
+                                                               │ │ │ │  │ │  │  
+╶──────────────────────────────────────────────────────────────┼─┼─┼─┼──┼─┼──┼─╴
+  AlphaBetaPlayer:RED(depth=2,value_fn=base,prunning=False)    │ │ │ │  │ │  │  
+  AlphaBetaPlayer:BLUE(depth=2,value_fn=base,prunning=False)   │ │ │ │  │ │  │  
+  AlphaBetaPlayer:ORANGE(depth=2,value_fn=base,prunning=False) │ │ │ │  │ │  │  
+  AlphaBetaPlayer:WHITE(depth=2,value_fn=base,prunning=False)  │ │ │ │  │ │  │  
+                                                               ╵ ╵ ╵ ╵  ╵ ╵  ╵  
+              Game Summary              
+            ╷           ╷               
+  AVG TICKS │ AVG TURNS │ AVG DURATION  
+╶───────────┼───────────┼──────────────╴
+     331.70 │     92.70 │  22.899 secs  
+            ╵           ╵               
+json files saved at: /home/runner/work/_temp/out/r012-ab4-20261217-0/games
+Playing 10 games...                                          ━━━━━━ 100% 0:00:00
+AlphaBetaPlayer:RED(depth=2,value_fn=base,prunning=False)    ━━━     50%        
+AlphaBetaPlayer:BLUE(depth=2,value_fn=base,prunning=False)   ━╸      30%        
+AlphaBetaPlayer:ORANGE(depth=2,value_fn=base,prunning=False) ━       20%        
+AlphaBetaPlayer:WHITE(depth=2,value_fn=base,prunning=False)           0%        
+                                 Last 10 Games                                  
+     ╷              ╷       ╷        ╷         ╷           ╷          ╷         
+   # │ SEATING      │ TURNS │ RED VP │ BLUE VP │ ORANGE VP │ WHITE VP │ WINNER  
+╶────┼──────────────┼───────┼────────┼─────────┼───────────┼──────────┼────────╴
+   1 │ RED,WHITE,O… │    78 │     10 │       3 │         4 │        9 │ RED     
+   2 │ WHITE,BLUE,… │    75 │      5 │      10 │         2 │        7 │ BLUE    
+   3 │ ORANGE,RED,… │    83 │     10 │       5 │         4 │        5 │ RED     
+   4 │ BLUE,ORANGE… │    86 │      4 │      10 │         3 │        6 │ BLUE    
+   5 │ WHITE,RED,O… │    63 │     10 │       5 │         5 │        5 │ RED     
+   6 │ RED,ORANGE,… │    71 │      3 │       5 │        10 │        4 │ ORANGE  
+   7 │ RED,BLUE,WH… │    83 │      8 │      10 │         9 │        3 │ BLUE    
+   8 │ BLUE,WHITE,… │    64 │     10 │       2 │         3 │        5 │ RED     
+   9 │ WHITE,BLUE,… │    81 │     10 │       5 │         6 │        4 │ RED     
+  10 │ BLUE,RED,OR… │    84 │      7 │       9 │        10 │        7 │ ORANGE  
+     ╵              ╵       ╵        ╵         ╵           ╵          ╵         
+                                 Player Summary                                 
+                                                               ╷ ╷ ╷ ╷  ╷ ╷  ╷  
+                                                               │ │ │ │  │ │  │  
+╶──────────────────────────────────────────────────────────────┼─┼─┼─┼──┼─┼──┼─╴
+  AlphaBetaPlayer:RED(depth=2,value_fn=base,prunning=False)    │ │ │ │  │ │  │  
+  AlphaBetaPlayer:BLUE(depth=2,value_fn=base,prunning=False)   │ │ │ │  │ │  │  
+  AlphaBetaPlayer:ORANGE(depth=2,value_fn=base,prunning=False) │ │ │ │  │ │  │  
+  AlphaBetaPlayer:WHITE(depth=2,value_fn=base,prunning=False)  │ │ │ │  │ │  │  
+                                                               ╵ ╵ ╵ ╵  ╵ ╵  ╵  
+              Game Summary              
+            ╷           ╷               
+  AVG TICKS │ AVG TURNS │ AVG DURATION  
+╶───────────┼───────────┼──────────────╴
+     262.00 │     76.80 │  15.603 secs  
+            ╵           ╵               
+json files saved at: /home/runner/work/_temp/out/r012-ab4-20261217-0/games
+Playing 10 games...                                          ━━━━━━ 100% 0:00:00
+AlphaBetaPlayer:RED(depth=2,value_fn=base,prunning=False)    ━       20%        
+AlphaBetaPlayer:BLUE(depth=2,value_fn=base,prunning=False)   ━╸      30%        
+AlphaBetaPlayer:ORANGE(depth=2,value_fn=base,prunning=False) ━╸      30%        
+AlphaBetaPlayer:WHITE(depth=2,value_fn=base,prunning=False)  ━       20%        
+                                 Last 10 Games                                  
+     ╷              ╷       ╷        ╷         ╷           ╷          ╷         
+   # │ SEATING      │ TURNS │ RED VP │ BLUE VP │ ORANGE VP │ WHITE VP │ WINNER  
+╶────┼──────────────┼───────┼────────┼─────────┼───────────┼──────────┼────────╴
+   1 │ WHITE,RED,O… │   112 │      5 │       9 │        10 │        7 │ ORANGE  
+   2 │ WHITE,RED,O… │    99 │     10 │       5 │         5 │        9 │ RED     
+   3 │ ORANGE,RED,… │    83 │     10 │       7 │         5 │        9 │ RED     
+   4 │ RED,WHITE,B… │    87 │      3 │       5 │         3 │       10 │ WHITE   
+   5 │ ORANGE,RED,… │   105 │      5 │      10 │         8 │        5 │ BLUE    
+   6 │ ORANGE,RED,… │    80 │      7 │      10 │         4 │        4 │ BLUE    
+   7 │ WHITE,RED,O… │    73 │      5 │      10 │         7 │        8 │ BLUE    
+   8 │ RED,ORANGE,… │   107 │      8 │       9 │        10 │        8 │ ORANGE  
+   9 │ ORANGE,WHIT… │    70 │      3 │       7 │        10 │        3 │ ORANGE  
+  10 │ WHITE,RED,O… │    78 │      7 │       5 │         5 │       10 │ WHITE   
+     ╵              ╵       ╵        ╵         ╵           ╵          ╵         
+                                 Player Summary                                 
+                                                               ╷ ╷ ╷ ╷  ╷ ╷  ╷  
+                                                               │ │ │ │  │ │  │  
+╶──────────────────────────────────────────────────────────────┼─┼─┼─┼──┼─┼──┼─╴
+  AlphaBetaPlayer:RED(depth=2,value_fn=base,prunning=False)    │ │ │ │  │ │  │  
+  AlphaBetaPlayer:BLUE(depth=2,value_fn=base,prunning=False)   │ │ │ │  │ │  │  
+  AlphaBetaPlayer:ORANGE(depth=2,value_fn=base,prunning=False) │ │ │ │  │ │  │  
+  AlphaBetaPlayer:WHITE(depth=2,value_fn=base,prunning=False)  │ │ │ │  │ │  │  
+                                                               ╵ ╵ ╵ ╵  ╵ ╵  ╵  
+              Game Summary              
+            ╷           ╷               
+  AVG TICKS │ AVG TURNS │ AVG DURATION  
+╶───────────┼───────────┼──────────────╴
+     324.00 │     89.40 │  21.469 secs  
+            ╵           ╵               
+json files saved at: /home/runner/work/_temp/out/r012-ab4-20261217-0/games
+Playing 10 games...                                          ━━━━━━ 100% 0:00:00
+AlphaBetaPlayer:RED(depth=2,value_fn=base,prunning=False)    ╸       10%        
+AlphaBetaPlayer:BLUE(depth=2,value_fn=base,prunning=False)   ━       20%        
+AlphaBetaPlayer:ORANGE(depth=2,value_fn=base,prunning=False) ━━━     50%        
+AlphaBetaPlayer:WHITE(depth=2,value_fn=base,prunning=False)  ━       20%        
+                                 Last 10 Games                                  
+     ╷              ╷       ╷        ╷         ╷           ╷          ╷         
+   # │ SEATING      │ TURNS │ RED VP │ BLUE VP │ ORANGE VP │ WHITE VP │ WINNER  
+╶────┼──────────────┼───────┼────────┼─────────┼───────────┼──────────┼────────╴
+   1 │ BLUE,RED,OR… │   102 │      8 │      10 │         7 │        6 │ BLUE    
+   2 │ BLUE,RED,WH… │    78 │      7 │      10 │         4 │        5 │ BLUE    
+   3 │ BLUE,RED,WH… │    85 │      9 │       5 │        10 │        4 │ ORANGE  
+   4 │ RED,WHITE,O… │    70 │     10 │       3 │         6 │        5 │ RED     
+   5 │ WHITE,BLUE,… │    85 │      8 │       5 │        10 │        5 │ ORANGE  
+   6 │ WHITE,BLUE,… │   106 │      4 │       9 │         7 │       10 │ WHITE   
+   7 │ WHITE,ORANG… │    71 │      6 │       7 │        10 │        5 │ ORANGE  
+   8 │ WHITE,ORANG… │    79 │      8 │       5 │        10 │        8 │ ORANGE  
+   9 │ WHITE,BLUE,… │   126 │      7 │       7 │         7 │       10 │ WHITE   
+  10 │ BLUE,WHITE,… │    73 │      7 │       8 │        10 │        3 │ ORANGE  
+     ╵              ╵       ╵        ╵         ╵           ╵          ╵         
+                                 Player Summary                                 
+                                                               ╷ ╷ ╷ ╷  ╷ ╷  ╷  
+                                                               │ │ │ │  │ │  │  
+╶──────────────────────────────────────────────────────────────┼─┼─┼─┼──┼─┼──┼─╴
+  AlphaBetaPlayer:RED(depth=2,value_fn=base,prunning=False)    │ │ │ │  │ │  │  
+  AlphaBetaPlayer:BLUE(depth=2,value_fn=base,prunning=False)   │ │ │ │  │ │  │  
+  AlphaBetaPlayer:ORANGE(depth=2,value_fn=base,prunning=False) │ │ │ │  │ │  │  
+  AlphaBetaPlayer:WHITE(depth=2,value_fn=base,prunning=False)  │ │ │ │  │ │  │  
+                                                               ╵ ╵ ╵ ╵  ╵ ╵  ╵  
+              Game Summary              
+            ╷           ╷               
+  AVG TICKS │ AVG TURNS │ AVG DURATION  
+╶───────────┼───────────┼──────────────╴
+     317.10 │     87.50 │  22.955 secs  
+            ╵           ╵               
+json files saved at: /home/runner/work/_temp/out/r012-ab4-20261217-0/games
+Playing 10 games...                                          ━━━━━━ 100% 0:00:00
+AlphaBetaPlayer:RED(depth=2,value_fn=base,prunning=False)    ━━      40%        
+AlphaBetaPlayer:BLUE(depth=2,value_fn=base,prunning=False)            0%        
+AlphaBetaPlayer:ORANGE(depth=2,value_fn=base,prunning=False) ━       20%        
+AlphaBetaPlayer:WHITE(depth=2,value_fn=base,prunning=False)  ━━      40%        
+                                 Last 10 Games                                  
+     ╷              ╷       ╷        ╷         ╷           ╷          ╷         
+   # │ SEATING      │ TURNS │ RED VP │ BLUE VP │ ORANGE VP │ WHITE VP │ WINNER  
+╶────┼──────────────┼───────┼────────┼─────────┼───────────┼──────────┼────────╴
+   1 │ WHITE,ORANG… │    98 │      6 │       8 │         3 │       10 │ WHITE   
+   2 │ WHITE,BLUE,… │   100 │      3 │       7 │        10 │        5 │ ORANGE  
+   3 │ BLUE,ORANGE… │    84 │      9 │       4 │         9 │       10 │ WHITE   
+   4 │ BLUE,WHITE,… │    73 │     10 │       4 │         3 │        5 │ RED     
+   5 │ WHITE,BLUE,… │    74 │      7 │       4 │         9 │       10 │ WHITE   
+   6 │ RED,WHITE,O… │   100 │      6 │       5 │        10 │        5 │ ORANGE  
+   7 │ ORANGE,RED,… │    87 │     10 │       6 │         5 │        5 │ RED     
+   8 │ RED,ORANGE,… │    70 │     10 │       5 │         4 │        6 │ RED     
+   9 │ ORANGE,BLUE… │    97 │     10 │       7 │         5 │        8 │ RED     
+  10 │ ORANGE,RED,… │    56 │      3 │       5 │         4 │       10 │ WHITE   
+     ╵              ╵       ╵        ╵         ╵           ╵          ╵         
+                                 Player Summary                                 
+                                                               ╷ ╷ ╷ ╷  ╷ ╷  ╷  
+                                                               │ │ │ │  │ │  │  
+╶──────────────────────────────────────────────────────────────┼─┼─┼─┼──┼─┼──┼─╴
+  AlphaBetaPlayer:RED(depth=2,value_fn=base,prunning=False)    │ │ │ │  │ │  │  
+  AlphaBetaPlayer:BLUE(depth=2,value_fn=base,prunning=False)   │ │ │ │  │ │  │  
+  AlphaBetaPlayer:ORANGE(depth=2,value_fn=base,prunning=False) │ │ │ │  │ │  │  
+  AlphaBetaPlayer:WHITE(depth=2,value_fn=base,prunning=False)  │ │ │ │  │ │  │  
+                                                               ╵ ╵ ╵ ╵  ╵ ╵  ╵  
+              Game Summary              
+            ╷           ╷               
+  AVG TICKS │ AVG TURNS │ AVG DURATION  
+╶───────────┼───────────┼──────────────╴
+     303.70 │     83.90 │  17.165 secs  
+            ╵           ╵               
+json files saved at: /home/runner/work/_temp/out/r012-ab4-20261217-0/games
+Playing 10 games...                                          ━━━━━━ 100% 0:00:00
+AlphaBetaPlayer:RED(depth=2,value_fn=base,prunning=False)    ━╸      30%        
+AlphaBetaPlayer:BLUE(depth=2,value_fn=base,prunning=False)   ━━━     50%        
+AlphaBetaPlayer:ORANGE(depth=2,value_fn=base,prunning=False) ╸       10%        
+AlphaBetaPlayer:WHITE(depth=2,value_fn=base,prunning=False)  ╸       10%        
+                                 Last 10 Games                                  
+     ╷              ╷       ╷        ╷         ╷           ╷          ╷         
+   # │ SEATING      │ TURNS │ RED VP │ BLUE VP │ ORANGE VP │ WHITE VP │ WINNER  
+╶────┼──────────────┼───────┼────────┼─────────┼───────────┼──────────┼────────╴
+   1 │ BLUE,WHITE,… │    54 │      3 │      10 │         3 │        3 │ BLUE    
+   2 │ RED,BLUE,OR… │   119 │      6 │      10 │         9 │        9 │ BLUE    
+   3 │ BLUE,ORANGE… │    99 │      5 │       6 │        11 │        7 │ ORANGE  
+   4 │ ORANGE,BLUE… │    71 │      5 │      10 │         6 │        4 │ BLUE    
+   5 │ RED,WHITE,B… │    78 │     10 │       5 │         4 │        4 │ RED     
+   6 │ RED,ORANGE,… │   104 │      5 │       7 │         5 │       10 │ WHITE   
+   7 │ ORANGE,WHIT… │    88 │      5 │      10 │         5 │        7 │ BLUE    
+   8 │ BLUE,ORANGE… │    72 │     10 │       8 │         3 │        5 │ RED     
+   9 │ RED,BLUE,OR… │    94 │     10 │       4 │         4 │        6 │ RED     
+  10 │ RED,BLUE,OR… │   103 │      8 │      10 │         9 │        8 │ BLUE    
+     ╵              ╵       ╵        ╵         ╵           ╵          ╵         
+                                 Player Summary                                 
+                                                               ╷ ╷ ╷ ╷  ╷ ╷  ╷  
+                                                               │ │ │ │  │ │  │  
+╶──────────────────────────────────────────────────────────────┼─┼─┼─┼──┼─┼──┼─╴
+  AlphaBetaPlayer:RED(depth=2,value_fn=base,prunning=False)    │ │ │ │  │ │  │  
+  AlphaBetaPlayer:BLUE(depth=2,value_fn=base,prunning=False)   │ │ │ │  │ │  │  
+  AlphaBetaPlayer:ORANGE(depth=2,value_fn=base,prunning=False) │ │ │ │  │ │  │  
+  AlphaBetaPlayer:WHITE(depth=2,value_fn=base,prunning=False)  │ │ │ │  │ │  │  
+                                                               ╵ ╵ ╵ ╵  ╵ ╵  ╵  
+              Game Summary              
+            ╷           ╷               
+  AVG TICKS │ AVG TURNS │ AVG DURATION  
+╶───────────┼───────────┼──────────────╴
+     312.40 │     88.20 │  23.791 secs  
+            ╵           ╵               
+json files saved at: /home/runner/work/_temp/out/r012-ab4-20261217-0/games
+Playing 10 games...                                          ━━━━━━ 100% 0:00:00
+AlphaBetaPlayer:RED(depth=2,value_fn=base,prunning=False)    ━       20%        
+AlphaBetaPlayer:BLUE(depth=2,value_fn=base,prunning=False)   ━━      40%        
+AlphaBetaPlayer:ORANGE(depth=2,value_fn=base,prunning=False) ━       20%        
+AlphaBetaPlayer:WHITE(depth=2,value_fn=base,prunning=False)  ━       20%        
+                                 Last 10 Games                                  
+     ╷              ╷       ╷        ╷         ╷           ╷          ╷         
+   # │ SEATING      │ TURNS │ RED VP │ BLUE VP │ ORANGE VP │ WHITE VP │ WINNER  
+╶────┼──────────────┼───────┼────────┼─────────┼───────────┼──────────┼────────╴
+   1 │ RED,BLUE,WH… │    71 │      5 │      10 │         5 │        2 │ BLUE    
+   2 │ BLUE,RED,OR… │    98 │      6 │      10 │         5 │        3 │ BLUE    
+   3 │ BLUE,WHITE,… │    88 │      6 │       7 │        10 │        5 │ ORANGE  
+   4 │ ORANGE,BLUE… │    61 │      4 │       6 │         3 │       11 │ WHITE   
+   5 │ ORANGE,WHIT… │    92 │     10 │       3 │         4 │        9 │ RED     
+   6 │ WHITE,ORANG… │    96 │      5 │      10 │         6 │        2 │ BLUE    
+   7 │ RED,ORANGE,… │    82 │     10 │       4 │         4 │        8 │ RED     
+   8 │ ORANGE,BLUE… │    94 │      8 │       5 │        10 │        5 │ ORANGE  
+   9 │ ORANGE,RED,… │    96 │      8 │      10 │         5 │        6 │ BLUE    
+  10 │ RED,WHITE,O… │   111 │      9 │       8 │         9 │       10 │ WHITE   
+     ╵              ╵       ╵        ╵         ╵           ╵          ╵         
+                                 Player Summary                                 
+                                                               ╷ ╷ ╷ ╷  ╷ ╷  ╷  
+                                                               │ │ │ │  │ │  │  
+╶──────────────────────────────────────────────────────────────┼─┼─┼─┼──┼─┼──┼─╴
+  AlphaBetaPlayer:RED(depth=2,value_fn=base,prunning=False)    │ │ │ │  │ │  │  
+  AlphaBetaPlayer:BLUE(depth=2,value_fn=base,prunning=False)   │ │ │ │  │ │  │  
+  AlphaBetaPlayer:ORANGE(depth=2,value_fn=base,prunning=False) │ │ │ │  │ │  │  
+  AlphaBetaPlayer:WHITE(depth=2,value_fn=base,prunning=False)  │ │ │ │  │ │  │  
+                                                               ╵ ╵ ╵ ╵  ╵ ╵  ╵  
+              Game Summary              
+            ╷           ╷               
+  AVG TICKS │ AVG TURNS │ AVG DURATION  
+╶───────────┼───────────┼──────────────╴
+     314.80 │     88.90 │  19.632 secs  
+            ╵           ╵               
+json files saved at: /home/runner/work/_temp/out/r012-ab4-20261217-0/games
+Playing 10 games...                                          ━━━━━━ 100% 0:00:00
+AlphaBetaPlayer:RED(depth=2,value_fn=base,prunning=False)    ━       20%        
+AlphaBetaPlayer:BLUE(depth=2,value_fn=base,prunning=False)   ━╸      30%        
+AlphaBetaPlayer:ORANGE(depth=2,value_fn=base,prunning=False) ━       20%        
+AlphaBetaPlayer:WHITE(depth=2,value_fn=base,prunning=False)  ━╸      30%        
+                                 Last 10 Games                                  
+     ╷              ╷       ╷        ╷         ╷           ╷          ╷         
+   # │ SEATING      │ TURNS │ RED VP │ BLUE VP │ ORANGE VP │ WHITE VP │ WINNER  
+╶────┼──────────────┼───────┼────────┼─────────┼───────────┼──────────┼────────╴
+   1 │ RED,WHITE,O… │    59 │      6 │       3 │         3 │       10 │ WHITE   
+   2 │ ORANGE,RED,… │    54 │      5 │       2 │        10 │        5 │ ORANGE  
+   3 │ WHITE,RED,B… │    77 │      4 │       6 │        10 │        7 │ ORANGE  
+   4 │ WHITE,RED,O… │    81 │      9 │      10 │         6 │        7 │ BLUE    
+   5 │ WHITE,ORANG… │   113 │      5 │      10 │         6 │        7 │ BLUE    
+   6 │ BLUE,RED,WH… │    80 │      4 │       7 │         6 │       11 │ WHITE   
+   7 │ WHITE,ORANG… │    86 │      9 │       2 │         4 │       10 │ WHITE   
+   8 │ RED,WHITE,O… │    74 │     10 │       3 │         7 │        5 │ RED     
+   9 │ WHITE,ORANG… │    92 │     10 │       4 │         7 │        7 │ RED     
+  10 │ RED,WHITE,B… │    76 │      6 │      10 │         7 │        7 │ BLUE    
+     ╵              ╵       ╵        ╵         ╵           ╵          ╵         
+                                 Player Summary                                 
+                                                               ╷ ╷ ╷ ╷  ╷ ╷  ╷  
+                                                               │ │ │ │  │ │  │  
+╶──────────────────────────────────────────────────────────────┼─┼─┼─┼──┼─┼──┼─╴
+  AlphaBetaPlayer:RED(depth=2,value_fn=base,prunning=False)    │ │ │ │  │ │  │  
+  AlphaBetaPlayer:BLUE(depth=2,value_fn=base,prunning=False)   │ │ │ │  │ │  │  
+  AlphaBetaPlayer:ORANGE(depth=2,value_fn=base,prunning=False) │ │ │ │  │ │  │  
+  AlphaBetaPlayer:WHITE(depth=2,value_fn=base,prunning=False)  │ │ │ │  │ │  │  
+                                                               ╵ ╵ ╵ ╵  ╵ ╵  ╵  
+              Game Summary              
+            ╷           ╷               
+  AVG TICKS │ AVG TURNS │ AVG DURATION  
+╶───────────┼───────────┼──────────────╴
+     285.80 │     79.20 │  18.720 secs  
+            ╵           ╵               
+json files saved at: /home/runner/work/_temp/out/r012-ab4-20261217-0/games
+Playing 10 games...                                          ━━━━━━ 100% 0:00:00
+AlphaBetaPlayer:RED(depth=2,value_fn=base,prunning=False)    ━       20%        
+AlphaBetaPlayer:BLUE(depth=2,value_fn=base,prunning=False)   ━       20%        
+AlphaBetaPlayer:ORANGE(depth=2,value_fn=base,prunning=False) ━       20%        
+AlphaBetaPlayer:WHITE(depth=2,value_fn=base,prunning=False)  ━━      40%        
+                                 Last 10 Games                                  
+     ╷              ╷       ╷        ╷         ╷           ╷          ╷         
+   # │ SEATING      │ TURNS │ RED VP │ BLUE VP │ ORANGE VP │ WHITE VP │ WINNER  
+╶────┼──────────────┼───────┼────────┼─────────┼───────────┼──────────┼────────╴
+   1 │ WHITE,ORANG… │   118 │      7 │       7 │         9 │       11 │ WHITE   
+   2 │ WHITE,RED,O… │    82 │      4 │       7 │         9 │       10 │ WHITE   
+   3 │ RED,WHITE,O… │   110 │     10 │       6 │         9 │        8 │ RED     
+   4 │ RED,BLUE,WH… │    78 │     10 │       3 │         5 │        6 │ RED     
+   5 │ ORANGE,WHIT… │   101 │      7 │      10 │         8 │        6 │ BLUE    
+   6 │ ORANGE,WHIT… │    55 │      6 │       3 │         4 │       10 │ WHITE   
+   7 │ ORANGE,WHIT… │    78 │      6 │       5 │        10 │        2 │ ORANGE  
+   8 │ RED,ORANGE,… │    96 │      4 │      10 │         5 │        5 │ BLUE    
+   9 │ ORANGE,BLUE… │    70 │      4 │       8 │        10 │        6 │ ORANGE  
+  10 │ BLUE,WHITE,… │    43 │      3 │       2 │         4 │       10 │ WHITE   
+     ╵              ╵       ╵        ╵         ╵           ╵          ╵         
+                                 Player Summary                                 
+                                                               ╷ ╷ ╷ ╷  ╷ ╷  ╷  
+                                                               │ │ │ │  │ │  │  
+╶──────────────────────────────────────────────────────────────┼─┼─┼─┼──┼─┼──┼─╴
+  AlphaBetaPlayer:RED(depth=2,value_fn=base,prunning=False)    │ │ │ │  │ │  │  
+  AlphaBetaPlayer:BLUE(depth=2,value_fn=base,prunning=False)   │ │ │ │  │ │  │  
+  AlphaBetaPlayer:ORANGE(depth=2,value_fn=base,prunning=False) │ │ │ │  │ │  │  
+  AlphaBetaPlayer:WHITE(depth=2,value_fn=base,prunning=False)  │ │ │ │  │ │  │  
+                                                               ╵ ╵ ╵ ╵  ╵ ╵  ╵  
+              Game Summary              
+            ╷           ╷               
+  AVG TICKS │ AVG TURNS │ AVG DURATION  
+╶───────────┼───────────┼──────────────╴
+     303.40 │     83.10 │  20.023 secs  
+            ╵           ╵               
+json files saved at: /home/runner/work/_temp/out/r012-ab4-20261217-0/games
