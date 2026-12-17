@@ -171,3 +171,15 @@ def test_bridge_answers_with_our_ai_over_recorded_messages():
     assert len(replies) == len(decides)
     assert all(r in m["playable_actions"] for r, m in zip(replies, decides, strict=True))
     assert stats.errors == 0 and stats.fallbacks == 0
+
+
+def test_choose_works_with_mcts_agent():
+    """R-012: 一番強い AI（MCTS）も、写した局面で打てる手を選べる（写し損ね0）。"""
+    agent = make_agent("mcts", seed=0)
+    fallbacks = 0
+    for bm, m in _decides()[:40]:
+        action, fell_back = choose(bm, m["state"], m["playable_actions"], agent, m["color"], seed=1)
+        assert action in m["playable_actions"]
+        fallbacks += fell_back
+    assert fallbacks == 0
+    assert agent.searches > 0

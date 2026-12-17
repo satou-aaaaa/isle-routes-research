@@ -191,6 +191,10 @@ AGENTS = {"random": RandomAgent, "greedy": GreedyAgent, "greedy_win": WinCheckAg
 
 
 def make_agent(name: str, seed: int | None = None):
+    if name == "mcts":  # 一番強い AI（R-003）。mcts.py がこのファイルを読むので、ここで遅れて読む
+        from .mcts import MCTSAgent
+
+        return MCTSAgent(seed=seed)
     if name not in AGENTS:
-        raise ValueError(f"unknown agent {name}; choose from {sorted(AGENTS)}")
+        raise ValueError(f"unknown agent {name}; choose from {sorted([*AGENTS, 'mcts'])}")
     return AGENTS[name](seed=seed)
