@@ -95,6 +95,7 @@ class Stats:
         self.total_ms = 0.0
         self.wins: dict[str, int] = {}
         self.my_color: str | None = None
+        self.my_seat: int | None = None  # この局で座った順（0 が最初、R-012 の席ごとの勝率）
         self.board: Any = None  # bridge_map.BoardMap（before で作る）
         self.agent: Any = None
         self.fallbacks = 0  # こちらの AI の手を写せず、代わりの手にした回数
@@ -148,6 +149,8 @@ def handle(msg: dict[str, Any], rng: random.Random, stats: Stats) -> dict[str, A
     if kind == "before":
         stats.games += 1
         stats.my_color = msg.get("color")
+        colors = (msg.get("state") or {}).get("colors") or []
+        stats.my_seat = colors.index(stats.my_color) if stats.my_color in colors else None
         stats.board = None
         try:
             from .bridge_map import BoardMap
@@ -169,6 +172,10 @@ def handle(msg: dict[str, Any], rng: random.Random, stats: Stats) -> dict[str, A
         w = msg.get("winning_color")
         key = "me" if w is not None and w == stats.my_color else str(w)
         stats.wins[key] = stats.wins.get(key, 0) + 1
+        print(
+            f"[{NAME}] game seat={stats.my_seat} color={stats.my_color} winner={w}",
+            file=sys.stderr,
+        )
         print(stats.line(), file=sys.stderr, flush=True)
         return None
     return None  # step と知らない種類は答えない（落ちない）
