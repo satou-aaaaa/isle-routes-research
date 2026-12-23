@@ -1,0 +1,22 @@
+shard: 3  opts: --c-ucb 1.0  boards: 100
+{"opts": {"sims": 96, "top_k": 5, "c_ucb": 1.0, "temp": 1.0, "depth": 1}, "opp": "mcts", "games": 40, "wins": 6, "win_rate": 0.15, "ci95": [0.0393, 0.2607], "avg_vp": 7.1, "seat_wins": [0, 2, 3, 1], "avg_seconds_per_game": 43.05, "wall_seconds": 469.7}
+MCTS の勝率 15.0%（95%の幅 3.9%〜26.1%）40局 → はっきりしない
+{"opts": {"sims": 96, "top_k": 5, "c_ucb": 1.0, "temp": 1.0, "depth": 1}, "opp": "mcts", "games": 40, "wins": 11, "win_rate": 0.275, "ci95": [0.1366, 0.4134], "avg_vp": 7.25, "seat_wins": [3, 2, 3, 3], "avg_seconds_per_game": 44.6, "wall_seconds": 513.0}
+MCTS の勝率 27.5%（95%の幅 13.7%〜41.3%）40局 → はっきりしない
+{"opts": {"sims": 96, "top_k": 5, "c_ucb": 1.0, "temp": 1.0, "depth": 1}, "opp": "mcts", "games": 40, "wins": 9, "win_rate": 0.225, "ci95": [0.0956, 0.3544], "avg_vp": 7.42, "seat_wins": [2, 3, 1, 3], "avg_seconds_per_game": 45.07, "wall_seconds": 509.9}
+MCTS の勝率 22.5%（95%の幅 9.6%〜35.4%）40局 → はっきりしない
+{"opts": {"sims": 96, "top_k": 5, "c_ucb": 1.0, "temp": 1.0, "depth": 1}, "opp": "mcts", "games": 40, "wins": 11, "win_rate": 0.275, "ci95": [0.1366, 0.4134], "avg_vp": 7.22, "seat_wins": [2, 3, 1, 5], "avg_seconds_per_game": 48.74, "wall_seconds": 547.1}
+MCTS の勝率 27.5%（95%の幅 13.7%〜41.3%）40局 → はっきりしない
+{"opts": {"sims": 96, "top_k": 5, "c_ucb": 1.0, "temp": 1.0, "depth": 1}, "opp": "mcts", "games": 40, "wins": 8, "win_rate": 0.2, "ci95": [0.076, 0.324], "avg_vp": 7.22, "seat_wins": [1, 3, 2, 2], "avg_seconds_per_game": 40.05, "wall_seconds": 455.9}
+MCTS の勝率 20.0%（95%の幅 7.6%〜32.4%）40局 → はっきりしない
+{"opts": {"sims": 96, "top_k": 5, "c_ucb": 1.0, "temp": 1.0, "depth": 1}, "opp": "mcts", "games": 40, "wins": 6, "win_rate": 0.15, "ci95": [0.0393, 0.2607], "avg_vp": 7.33, "seat_wins": [1, 0, 1, 4], "avg_seconds_per_game": 41.49, "wall_seconds": 467.1}
+MCTS の勝率 15.0%（95%の幅 3.9%〜26.1%）40局 → はっきりしない
+{"opts": {"sims": 96, "top_k": 5, "c_ucb": 1.0, "temp": 1.0, "depth": 1}, "opp": "mcts", "games": 40, "wins": 13, "win_rate": 0.325, "ci95": [0.1798, 0.4702], "avg_vp": 7.12, "seat_wins": [3, 2, 3, 5], "avg_seconds_per_game": 42.72, "wall_seconds": 463.1}
+MCTS の勝率 32.5%（95%の幅 18.0%〜47.0%）40局 → はっきりしない
+{"opts": {"sims": 96, "top_k": 5, "c_ucb": 1.0, "temp": 1.0, "depth": 1}, "opp": "mcts", "games": 40, "wins": 12, "win_rate": 0.3, "ci95": [0.158, 0.442], "avg_vp": 7.72, "seat_wins": [2, 6, 2, 2], "avg_seconds_per_game": 48.65, "wall_seconds": 537.5}
+MCTS の勝率 30.0%（95%の幅 15.8%〜44.2%）40局 → はっきりしない
+{"opts": {"sims": 96, "top_k": 5, "c_ucb": 1.0, "temp": 1.0, "depth": 1}, "opp": "mcts", "games": 40, "wins": 12, "win_rate": 0.3, "ci95": [0.158, 0.442], "avg_vp": 7.15, "seat_wins": [3, 4, 2, 3], "avg_seconds_per_game": 40.57, "wall_seconds": 499.7}
+MCTS の勝率 30.0%（95%の幅 15.8%〜44.2%）40局 → はっきりしない
+{"opts": {"sims": 96, "top_k": 5, "c_ucb": 1.0, "temp": 1.0, "depth": 1}, "opp": "mcts", "games": 40, "wins": 12, "win_rate": 0.3, "ci95": [0.158, 0.442], "avg_vp": 7.28, "seat_wins": [5, 4, 2, 1], "avg_seconds_per_game": 38.66, "wall_seconds": 463.7}
+MCTS の勝率 30.0%（95%の幅 15.8%〜44.2%）40局 → はっきりしない
+{"opts": {"sims": 96, "top_k": 5, "c_ucb": 1.0, "temp": 1.0, "depth": 1}, "games": 400, "wins": 100, "win_rate": 0.25, "ci95": [0.2076, 0.2924], "avg_vp": 7.28, "seat_wins": [22, 29, 20, 29], "avg_seconds_per_game": 43.36}
