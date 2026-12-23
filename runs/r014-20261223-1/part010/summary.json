@@ -1,0 +1,26 @@
+{
+ "opts": {
+  "sims": 96,
+  "top_k": 8,
+  "c_ucb": 0.5,
+  "temp": 1.0,
+  "depth": 1
+ },
+ "opp": "mcts",
+ "games": 40,
+ "wins": 16,
+ "win_rate": 0.4,
+ "ci95": [
+  0.2482,
+  0.5518
+ ],
+ "avg_vp": 7.55,
+ "seat_wins": [
+  7,
+  1,
+  3,
+  5
+ ],
+ "avg_seconds_per_game": 22.49,
+ "wall_seconds": 257.5
+}
