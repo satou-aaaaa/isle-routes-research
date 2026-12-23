@@ -1,0 +1,1 @@
+shard: 6  opts: 既定  boards: 100
