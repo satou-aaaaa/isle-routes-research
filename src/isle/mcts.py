@@ -84,8 +84,11 @@ class MCTSAgent(WinCheckAgent):
         c_ucb: float = 0.5,
         temp: float = 1.0,
         depth: int = 1,
+        leaf_weights=None,
     ):
         super().__init__(weights, seed)
+        # 葉の値だけに使う重み（R-018 で自己対戦から学ぶ）。None なら weights と同じ
+        self.leaf_w = weights if leaf_weights is None else tuple(leaf_weights)
         self.sims = sims
         self.top_k = top_k
         self.c_ucb = c_ucb
@@ -159,7 +162,7 @@ class MCTSAgent(WinCheckAgent):
             if c.winner is None:
                 c.apply(cands[i])
                 _play_until_my_next_turn(c, me, rollout, self.depth)
-            w[i] += leaf_value(c, me, self.temp, self.w)
+            w[i] += leaf_value(c, me, self.temp, self.leaf_w)
             n[i] += 1
         best = max(range(len(cands)), key=lambda j: (n[j], w[j] / n[j]))
         return cands[best]
